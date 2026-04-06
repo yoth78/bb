@@ -1,0 +1,38 @@
+/* Custom Theme Overrides for Dark Mode - AddisTech Blue/Black/Green */
+@layer base {
+  .dark {
+    --background: oklch(0.1 0 0); /* Pure Black background */
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.12 0 0); /* Slightly lighter black for cards */
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.12 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.623 0.214 259.815); /* Electric Blue */
+    --primary-foreground: oklch(1 0 0);
+    --secondary: oklch(0.723 0.219 149.579); /* Vibrant Green */
+    --secondary-foreground: oklch(0.1 0 0);
+    --muted: oklch(0.18 0 0);
+    --muted-foreground: oklch(0.7 0 0);
+    --accent: oklch(0.2 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.6 0.2 30);
+    --destructive-foreground: oklch(1 0 0);
+    --border: oklch(0.2 0 0);
+    --input: oklch(0.2 0 0);
+    --ring: oklch(0.623 0.214 259.815);
+  }
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
